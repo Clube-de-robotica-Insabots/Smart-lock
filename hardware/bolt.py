@@ -1,5 +1,6 @@
 from time import sleep, monotonic
 import RPi.GPIO as GPIO
+from machine import Pin
 class BoltJammedError(Exception):
     pass
 
