@@ -5,8 +5,6 @@ class BoltJammedError(Exception):
 
 RELAY_ON = 1
 RELAY_OFF = 0
-# Os fins de curso estão ligados no NC: apertado abre o contato e o pull-up leva o pino para HIGH.
-# Se um fio soltar, o pino também fica HIGH e o motor para (falha segura).
 SWITCH_PRESSED = 1
 TIMEOUT_SECONDS = 5
 POLL_INTERVAL_SECONDS = 0.01
